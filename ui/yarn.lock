@@ -4702,10 +4702,10 @@ cron-parser@^5.10.7:
   dependencies:
     luxon "^3.7.2"
 
-cronstrue@^3.54.0:
-  version "3.54.0"
-  resolved "https://registry.yarnpkg.com/cronstrue/-/cronstrue-3.54.0.tgz#a2518697a296039e03cd85b20f70fcb2839cbac3"
-  integrity sha512-BhNXZRUJkvB9enrQJRWn9oDY/eTuCz+/aDAs5YU5oUVJWuCbTfdBRFzMOClDtzcWkhqOJmB4bpnBjcuxj+gvVw==
+cronstrue@^3.69.0:
+  version "3.69.0"
+  resolved "https://registry.yarnpkg.com/cronstrue/-/cronstrue-3.69.0.tgz#b3e63c178c99b0557207ce6afda5e2c22aa61609"
+  integrity sha512-zn3jLjOzRZFiFRJTZpHqAoipzFDHo5VzvU3bUnfuh5DeKGk6LHzjYwyAoIz42FC4X/vi7C/26UDRrg1k588Xcg==
 
 cross-spawn@^7.0.3:
   version "7.0.3"
